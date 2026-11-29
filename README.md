@@ -7,6 +7,23 @@
 
 > **当前发布方式：**下载 Release 中的 `index.html` 后在浏览器打开。本仓库没有启用 GitHub Pages，也不宣称提供在线演示。
 
+## 版本下载
+
+已将提供的 8 个 HTML 版本收录在 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)。表中校验值针对下载文件的原始字节；V4 保持为默认 `index.html`，其余版本使用独立文件名。版本名称沿用源文件标记；除静态检查外，未运行或比较各版本的实际功能，因此名称不代表已验证的功能差异。
+
+| 源版本 | 下载 | 大小（字节） | SHA-256 |
+| --- | --- | ---: | --- |
+| V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
+| R0-nightlight | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r0-nightlight.html) | 4,919,009 | `90433E755EF25904E04DB18B0734BC572CEE800280AC23E13B7CE56A78393E76` |
+| R1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r1.html) | 8,293,253 | `8E5720E09F9558E03F67DF01A58BEDE43DD59787D5E0ADD695BA4D92D6F17AC8` |
+| R2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r2.html) | 11,428,430 | `FD167FA123186727CA6C3C132EFC22649A415530D99888FDD13FCCF3E1E0C8AA` |
+| V1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v1.html) | 6,398,524 | `8A2B0257252E20177763FFE35A92FEC3D4CA522E4A71CF8EAE69EAD71B480A18` |
+| V2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v2.html) | 6,425,796 | `52335EA690CDE95A17C9A68461B0F10945660F1C684D4D2031CAA560DB5CB07C` |
+| V4（默认） | [index.html](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/index.html) | 31,575,429 | `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1` |
+| X-160FPS | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
+
+静态检查发现 R1、R2 和 V4 引用了 Cloudflare Web Analytics 外部脚本；其余五个 HTML 中未发现外部脚本引用。此项仅为静态观察，并非运行时网络审计。
+
 ## 项目概览
 
 主程序是根目录的 [`index.html`](index.html)，约 31.6 MB。静态检查显示它把界面代码、样式和大量内嵌数据放在同一文件中；主要代码包括 React 19.2.6 与 Three.js r187。该 HTML 还引用 Cloudflare Web Analytics 外部脚本，因此并非完全不联网的文件。
