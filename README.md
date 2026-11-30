@@ -11,16 +11,46 @@
 
 已将提供的 8 个 HTML 版本收录在 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)。表中校验值针对下载文件的原始字节；V4 保持为默认 `index.html`，其余版本使用独立文件名。版本名称沿用源文件标记；除静态检查外，未运行或比较各版本的实际功能，因此名称不代表已验证的功能差异。
 
+## 系列导览
+
+八个版本按源文件标记分为 R、X、V 三个系列。下列三张截图均为本地浏览器对代表版本的真实捕获；其中 X 系列截图捕获到加载界面，不代表已经实测或证明 160 FPS 性能。
+
+### R 系列：R0-nightlight、R1、R2
+
+R 系列保留三个独立版本。静态检查显示 R0-nightlight 与 R1/R2 的文件大小和外部脚本引用不同；R1 和 R2 引用了 Cloudflare Web Analytics，R0-nightlight 未发现外部脚本。未运行并比较各版本功能，因此不推断“nightlight”名称之外的具体差异。
+
+![R 系列代表版本 R2 的美国地形可视化界面截图](assets/screenshots/r-series.png)
+
+*图：R 系列代表版本 R2 在隔离本地浏览器中的实际界面截图。*
+
+### X 系列：X-160FPS
+
+X 系列只有 X-160FPS 一个版本。静态检查未发现外部脚本。“160FPS”来自源文件名；本次未执行或测量帧率，因此不要据此宣称实际可达到 160 FPS。
+
+![X 系列 X-160FPS 版本在本地浏览器中的加载界面截图](assets/screenshots/x-series.png)
+
+*图：X 系列代表版本 X-160FPS 在本地浏览器中的加载界面截图；未实测帧率。*
+
+### V 系列：V0、V1、V2、V4
+
+V 系列包含四个版本，其中 V4 是已发布的默认入口和现有 `index.html`。静态检查发现 V4 引用了 Cloudflare Web Analytics，V0、V1 和 V2 未发现外部脚本。除文件标记外，未核实各版本在界面、数据或性能上的差异。
+
+![V 系列代表版本 V4 的美国地形可视化界面截图](assets/screenshots/v-series.png)
+
+*图：V 系列代表版本 V4 的实际界面截图；这是默认下载入口。*
+
+## 版本清单与校验
+
 | 源版本 | 下载 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
-| V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
 | R0-nightlight | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r0-nightlight.html) | 4,919,009 | `90433E755EF25904E04DB18B0734BC572CEE800280AC23E13B7CE56A78393E76` |
 | R1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r1.html) | 8,293,253 | `8E5720E09F9558E03F67DF01A58BEDE43DD59787D5E0ADD695BA4D92D6F17AC8` |
 | R2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r2.html) | 11,428,430 | `FD167FA123186727CA6C3C132EFC22649A415530D99888FDD13FCCF3E1E0C8AA` |
+| X-160FPS | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
+| V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
 | V1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v1.html) | 6,398,524 | `8A2B0257252E20177763FFE35A92FEC3D4CA522E4A71CF8EAE69EAD71B480A18` |
 | V2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v2.html) | 6,425,796 | `52335EA690CDE95A17C9A68461B0F10945660F1C684D4D2031CAA560DB5CB07C` |
 | V4（默认） | [index.html](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/index.html) | 31,575,429 | `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1` |
-| X-160FPS | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
 
 静态检查发现 R1、R2 和 V4 引用了 Cloudflare Web Analytics 外部脚本；其余五个 HTML 中未发现外部脚本引用。此项仅为静态观察，并非运行时网络审计。
 
