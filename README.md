@@ -1,151 +1,193 @@
 # 美国三维地势图 · 3D Topographic Relief of the USA
 
-[English](README.en.md)
+[简体中文](#中文) · [English](#english)
 
-一个中文界面的美国三维地形可视化项目，以单个 HTML 文件交付。界面展示美国地形、州选择和若干地貌信息。
+## 中文
 
-[![下载 v1.0.0](https://img.shields.io/badge/下载-v1.0.0-2563eb)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest)
-[![单文件 HTML](https://img.shields.io/badge/交付-单文件%20HTML-0f766e)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest/download/index.html)
+美国地形交互式可视化项目，各版本以独立 HTML 文件交付。界面展示美国地形、州选择、三维视角控件及若干地貌信息。提供的 8 个版本按既有分类分为 X、R、V 三个系列；系列是版本归类，不代表已验证的性能或精度差异。
 
-> **当前发布方式：**下载 Release 中的 `usa-topographic-v3.html` 后在浏览器打开。
-## 演示视频
+[![v1.0.0 Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)
 
-[下载美国三维地形图演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
+### 演示视频
 
-> 视频为项目演示录屏。
+[观看/下载美国三维地形图演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
 
-## 版本下载
+视频为项目演示录屏，不代表性能或地理精度测试结果。
 
-已将提供的 8 个 HTML 版本收录在 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)。表中校验值针对下载文件的原始字节；原文件名为 V4 的版本仍是默认 `usa-topographic-v3.html`，但按实际界面归入 R 系列，其余版本使用独立文件名。同一系列是版本迭代差异，不同系列是不同效果作品。
+### 系列与版本
 
-## 系列导览
-
-八个版本按实际界面及用户确认的版本归属分为 X、R、V 三个系列。
-
-### X 系列：X-160FPS
-
-X 系列只有 X-160FPS 一个版本。
+**X 系列：X-160FPS（1 个版本）**
 
 ![X 系列 X-160FPS 版本的真实界面截图](assets/screenshots/x-160fps.png)
 
-*图：X 系列唯一版本 X-160FPS 的真实界面截图。*
+*X 系列版本的真实界面截图。*
 
-### R 系列：R0-nightlight、R1、R2、原 V4
-
-R 系列包含四个版本：R0-nightlight、R1、R2，以及usa-topographic-v3。
+**R 系列：R0-nightlight、R1、R2、原 V4/R4（4 个版本）**
 
 | R0-nightlight | R1 |
 | --- | --- |
 | ![R 系列 R0-nightlight 真实界面截图](assets/screenshots/r0-nightlight.png) | ![R 系列 R1 真实界面截图](assets/screenshots/r1.png) |
 
-| R2 | 原 V4（R 系列默认入口） |
+| R2 | 原 V4/R4（R 系列） |
 | --- | --- |
-| ![R 系列 R2 真实界面截图](assets/screenshots/r2.png) | ![原 V4 文件名但按实际界面归为 R 系列的真实截图](assets/screenshots/r4-v4-original.png) |
+| ![R 系列 R2 真实界面截图](assets/screenshots/r2.png) | ![原 V4、归入 R 系列的真实界面截图](assets/screenshots/r4-v4-original.png) |
 
-*图：R 系列四个版本的真实界面截图。原 V4 的 Release 资产名和文件名保持不变。*
+*R 系列四个版本的真实界面截图。原 V4 的 Release 资产文件名保留为 `usa-topographic-v3.html`。*
 
-### V 系列：V0、V1、V2
-
-V 系列包含三个版本：V0、V1 和 V2。静态检查未发现这三个文件引用外部脚本。
+**V 系列：V0、V1、V2（3 个版本）**
 
 | V0 | V1 | V2 |
 | --- | --- | --- |
 | ![V 系列 V0 真实界面截图](assets/screenshots/v0.png) | ![V 系列 V1 真实界面截图](assets/screenshots/v1.png) | ![V 系列 V2 真实界面截图](assets/screenshots/v2.png) |
 
-*图：V 系列三个版本的真实界面截图。*
+*V 系列三个版本的真实界面截图。*
 
-## 版本清单与校验
+### Release 下载与校验
 
-| 源版本 | 下载 | 大小（字节） | SHA-256 |
+所有版本及演示视频均可从 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) 下载。表中校验值针对 Release 中下载文件的原始字节。原 V4/R4 的 Release 资产名为 `usa-topographic-v3.html`。
+
+| 系列 / 源版本 | Release 下载 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
-| X-160FPS（X 系列） | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
-| R0-nightlight | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r0-nightlight.html) | 4,919,009 | `90433E755EF25904E04DB18B0734BC572CEE800280AC23E13B7CE56A78393E76` |
-| R1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r1.html) | 8,293,253 | `8E5720E09F9558E03F67DF01A58BEDE43DD59787D5E0ADD695BA4D92D6F17AC8` |
-| R2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r2.html) | 11,428,430 | `FD167FA123186727CA6C3C132EFC22649A415530D99888FDD13FCCF3E1E0C8AA` |
-| R4（原 V4，R 系列默认） | [index.html](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/index.html) | 31,575,429 | `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1` |
-| V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
-| V1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v1.html) | 6,398,524 | `8A2B0257252E20177763FFE35A92FEC3D4CA522E4A71CF8EAE69EAD71B480A18` |
-| V2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v2.html) | 6,425,796 | `52335EA690CDE95A17C9A68461B0F10945660F1C684D4D2031CAA560DB5CB07C` |
+| X — X-160FPS | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
+| R — R0-nightlight | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r0-nightlight.html) | 4,919,009 | `90433E755EF25904E04DB18B0734BC572CEE800280AC23E13B7CE56A78393E76` |
+| R — R1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r1.html) | 8,293,253 | `8E5720E09F9558E03F67DF01A58BEDE43DD59787D5E0ADD695BA4D92D6F17AC8` |
+| R — R2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r2.html) | 11,428,430 | `FD167FA123186727CA6C3C132EFC22649A415530D99888FDD13FCCF3E1E0C8AA` |
+| R — 原 V4/R4 | [HTML（Release 文件名：`usa-topographic-v3.html`）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v3.html) | 31,575,429 | `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1` |
+| V — V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
+| V — V1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v1.html) | 6,398,524 | `8A2B0257252E20177763FFE35A92FEC3D4CA522E4A71CF8EAE69EAD71B480A18` |
+| V — V2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v2.html) | 6,425,796 | `52335EA690CDE95A17C9A68461B0F10945660F1C684D4D2031CAA560DB5CB07C` |
 
+校验示例：
 
-## 项目概览
-
-主程序是根目录的 [`index.html`](index.html)，约 31.6 MB。静态检查显示它把界面代码、样式和大量内嵌数据放在同一文件中；主要代码包括 React 19.2.6 与 Three.js r187。该 HTML 还引用 Cloudflare Web Analytics 外部脚本，因此并非完全不联网的文件。
-
-```mermaid
-flowchart LR
-    A[下载 index.html] --> B[现代桌面浏览器]
-    B --> C[React 界面]
-    C --> D[Three.js 与 WebGL 地形视图]
-    C --> E[州选择、视角与显示控制]
-    B -.联网时加载.-> F[Cloudflare Web Analytics]
+```powershell
+Get-FileHash .\usa-topographic-v3.html -Algorithm SHA256
 ```
 
-上图根据 HTML 的静态结构绘制。
+```sh
+shasum -a 256 usa-topographic-v3.html
+```
 
-## 界面功能线索
+### 下载与运行
 
-| 功能 | 源文件中的线索 |
-| --- | --- |
-| 美国地形与州选择 | 州代码、FIPS 字段、选择州后定位/放大的代码 |
-| 三维视角 | Three.js、WebGL 渲染器、相机和旋转/缩放控制 |
-| 日照外观 | “Sun / Moon”切换及日照联动文案 |
-| 地貌信息 | 地形剖面工具、地貌地点及标注的海拔 |
-| 导出与显示 | PNG 导出代码、“导出独立 HTML”、地形画质和复位控件 |
-| 水系显示 | 界面文案提及水网；其数量与地理准确性未核实 |
-
-## 下载与运行
-
-1. 从 [GitHub Releases](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest) 下载 `usa-topographic-v3.html`。
-2. 在支持 WebGL 的现代桌面浏览器中打开文件。若浏览器限制本地文件功能或页面无法正常显示，可在文件所在目录启动临时静态服务器：
+1. 从上表或 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) 下载所需 HTML 文件。
+2. 在启用 WebGL 的现代桌面浏览器中打开下载文件。若浏览器限制本地文件功能或页面无法正常显示，可在文件所在目录启动临时静态服务器：
 
    ```sh
    python -m http.server 8000
    ```
 
-   然后访问 <http://localhost:8000/>。该命令仅提供静态文件服务，不会安装项目依赖。
-3. 如需校验下载文件，请先计算 SHA-256，并与下方值比较。
+   然后访问 `http://localhost:8000/<下载的文件名>`。该命令只提供静态文件服务，不会安装项目依赖。
+3. 如需验证文件完整性，计算 SHA-256 并与版本表中的值比较。
 
-**运行要求（基于静态检查，未实测）：**现代浏览器、启用 WebGL 的图形环境，以及足够的内存和显存。建议使用桌面设备；不同浏览器、操作系统、显卡和移动设备上的兼容性尚未验证。
+运行环境要求基于静态检查，未经兼容性实测。浏览器需支持 WebGL；建议使用桌面设备。不同浏览器、操作系统、显卡和移动设备上的兼容性，以及实际帧率、内存/显存占用、渲染和导出结果均未验证。
 
-## 文件与校验
+### 项目结构、数据与网络
 
-| 文件 | 说明 |
+仓库根目录的 [`index.html`](index.html) 是主版本文件，大小为 `31,575,429` 字节，SHA-256 为 `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1`。静态检查显示页面将界面代码、样式和大量内容放在单个 HTML 中；识别到 React 19.2.6 与 Three.js r187。
+
+界面包含美国地形、州选择、三维视角、日照外观、地形剖面及导出/显示控件等线索。页面文字提及“USGS 4096×2304”“16-bit USGS”及“5,147 条水网”；这些来源、数量和地理准确性未独立核实。
+
+静态检查发现 R1、R2 和原 V4/R4 引用了 `static.cloudflareinsights.com` 上的 Cloudflare Web Analytics 脚本。联网打开这些版本时，浏览器可能请求该外部脚本；实际网络请求和数据处理行为未在浏览器中验证。静态检查没有在其余版本中发现外部脚本引用。
+
+项目以 HTML 文件交付；仓库未提供构建脚本、依赖清单、测试、安装器或服务器端 API。页面可能需要较多图形资源；实际资源需求和兼容性未测试。
+
+### 许可、使用限制与免责声明
+
+仓库中的 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) 列出从内嵌代码识别到的 React 19.2.6 和 Three.js r187 的 MIT 许可文本。这些声明并非完整软件物料清单，也不代表对项目中其他代码、数据或素材的许可结论；项目级许可未在仓库中另行声明。
+
+本项目仅用于可视化和教育探索，不用于导航、工程、应急响应、测绘或任何需要精确地理数据的用途。地形、地名、海拔和水系信息可能不准确、不完整或未经验证。项目按“现状”提供，不附带任何明示或默示保证。
+
+## English
+
+An interactive visualization of U.S. terrain, delivered as individual HTML files. The interface presents U.S. terrain, state selection, 3D view controls, and some landform information. The eight supplied versions are grouped into three established series: X, R, and V. These are version groupings, not verified claims about differences in performance or accuracy.
+
+[![v1.0.0 Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)
+
+### Demo video
+
+[Watch or download the U.S. 3D terrain demo video (MP4)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
+
+The video is a screen recording for demonstration; it is not a performance or geographic-accuracy test.
+
+### Series and versions
+
+**X series: X-160FPS (1 version)**
+
+![Actual interface screenshot of the X-160FPS version in the X series](assets/screenshots/x-160fps.png)
+
+*Actual interface screenshot of the X-series version.*
+
+**R series: R0-nightlight, R1, R2, and the original V4/R4 (4 versions)**
+
+| R0-nightlight | R1 |
 | --- | --- |
-| [`index.html`](index.html) | 用户提供的原始 HTML，逐字节保留 |
-| [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 已识别的 React 与 Three.js 许可文本 |
+| ![Actual interface screenshot of R0-nightlight in the R series](assets/screenshots/r0-nightlight.png) | ![Actual interface screenshot of R1 in the R series](assets/screenshots/r1.png) |
 
-- 文件大小：`31,575,429` 字节（约 30.1 MiB / 31.6 MB）
-- SHA-256：`C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1`
-- 直接下载：[index.html（GitHub Release）](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest/download/index.html)
+| R2 | Original V4/R4 (R series) |
+| --- | --- |
+| ![Actual interface screenshot of R2 in the R series](assets/screenshots/r2.png) | ![Actual interface screenshot of the original V4, classified in the R series](assets/screenshots/r4-v4-original.png) |
 
-校验示例：
+*Actual interface screenshots of the four R-series versions. The original V4 Release asset retains the filename `usa-topographic-v3.html`.*
+
+**V series: V0, V1, V2 (3 versions)**
+
+| V0 | V1 | V2 |
+| --- | --- | --- |
+| ![Actual interface screenshot of V0 in the V series](assets/screenshots/v0.png) | ![Actual interface screenshot of V1 in the V series](assets/screenshots/v1.png) | ![Actual interface screenshot of V2 in the V series](assets/screenshots/v2.png) |
+
+*Actual interface screenshots of the three V-series versions.*
+
+### Release downloads and checksums
+
+All versions and the demo video are available from the [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0). Checksums below are for the original bytes of the downloaded Release files. The original V4/R4 Release asset is named `usa-topographic-v3.html`.
+
+| Series / source version | Release download | Size (bytes) | SHA-256 |
+| --- | --- | ---: | --- |
+| X — X-160FPS | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-x-160fps.html) | 8,470,471 | `0207622A8BABD391BBD278BBCC6EC271931EBD3998751A1F869240B1D657DE59` |
+| R — R0-nightlight | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r0-nightlight.html) | 4,919,009 | `90433E755EF25904E04DB18B0734BC572CEE800280AC23E13B7CE56A78393E76` |
+| R — R1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r1.html) | 8,293,253 | `8E5720E09F9558E03F67DF01A58BEDE43DD59787D5E0ADD695BA4D92D6F17AC8` |
+| R — R2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-r2.html) | 11,428,430 | `FD167FA123186727CA6C3C132EFC22649A415530D99888FDD13FCCF3E1E0C8AA` |
+| R — original V4/R4 | [HTML (Release filename: `usa-topographic-v3.html`)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v3.html) | 31,575,429 | `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1` |
+| V — V0 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v0.html) | 6,397,255 | `502C9A759564C2B0E4906DBF6F9ACB912BCC654C3941E8DA2B36E113CFD3C06B` |
+| V — V1 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v1.html) | 6,398,524 | `8A2B0257252E20177763FFE35A92FEC3D4CA522E4A71CF8EAE69EAD71B480A18` |
+| V — V2 | [HTML](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v2.html) | 6,425,796 | `52335EA690CDE95A17C9A68461B0F10945660F1C684D4D2031CAA560DB5CB07C` |
+
+Checksum examples:
 
 ```powershell
-Get-FileHash .\index.html -Algorithm SHA256
+Get-FileHash .\usa-topographic-v3.html -Algorithm SHA256
 ```
 
 ```sh
-shasum -a 256 index.html
+shasum -a 256 usa-topographic-v3.html
 ```
 
-## 数据、限制与兼容性
+### Download and run
 
-- HTML 界面写有“USGS 4096×2304”“16-bit USGS”及“5,147 条水网”等说明。
-- 页面可能需要较多图形资源。实际帧率、内存占用、渲染效果、导出结果及浏览器兼容性均未测试。
-- 源文件未提供构建脚本、依赖清单、测试、安装器或服务器端 API；项目交付的是 HTML 文件。
+1. Download the desired HTML file from the table above or the [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0).
+2. Open the downloaded file in a modern desktop browser with WebGL enabled. If the browser restricts local-file features or the page does not display correctly, start a temporary static server in the file's directory:
 
-## 网络与安全提示
+   ```sh
+   python -m http.server 8000
+   ```
 
-静态检查发现 HTML 引用了 `static.cloudflareinsights.com` 上的 Cloudflare Web Analytics 脚本。联网打开时，浏览器会请求该外部脚本；其网络行为与数据处理受 Cloudflare 服务及其政策约束。没有在浏览器开发者工具中验证实际请求或收集的数据。
+   Then visit `http://localhost:8000/<downloaded-filename>`. This command only serves static files; it does not install project dependencies.
+3. To verify the file, calculate its SHA-256 and compare it with the version table.
 
-文件包含大量内嵌 JavaScript。本次发布只做了静态检查，没有执行、沙箱运行或安全审计该程序。
+Runtime requirements are based on static inspection and have not been tested for compatibility. The browser must support WebGL; a desktop device is recommended. Compatibility across browsers, operating systems, graphics cards, and mobile devices—and actual frame rate, memory/video-memory use, rendering, and export results—has not been verified.
 
-## 许可与来源
+### Project structure, data, and network
 
-已从内嵌代码识别到 React 19.2.6 和 Three.js r187；相应 MIT 许可文本见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。这只是根据可识别的版本标记整理的第三方声明，并非完整软件物料清单。
+The root [`index.html`](index.html) is the main version file, at `31,575,429` bytes with SHA-256 `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1`. Static inspection shows that the page packages interface code, styles, and substantial content in one HTML file; React 19.2.6 and Three.js r187 were identified.
 
+The interface contains clues for U.S. terrain, state selection, 3D view, sunlight appearance, terrain profiles, and export/display controls. The page text mentions “USGS 4096×2304,” “16-bit USGS,” and “5,147 water-network lines”; these sources, counts, and geographic accuracy have not been independently verified.
 
-## 免责声明
+Static inspection found references in R1, R2, and the original V4/R4 to the Cloudflare Web Analytics script hosted at `static.cloudflareinsights.com`. When these versions are opened online, the browser may request that external script; actual network requests and data handling were not verified in a browser. Static inspection did not find external script references in the other versions.
 
-本项目仅用于可视化和教育探索，不用于导航、工程、应急响应、测绘或其他需要精确地理数据的用途。地形、地名、海拔和水系信息可能不准确、不完整或未经验证。项目按“现状”提供，不附带任何明示或默示保证。
+The project is delivered as HTML files; the repository provides no build scripts, dependency manifest, tests, installer, or server-side API. The page may require substantial graphics resources; actual resource requirements and compatibility have not been tested.
+
+### Licensing, use limitations, and disclaimer
+
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) contains MIT license text for React 19.2.6 and Three.js r187, identified in the embedded code. These notices are not a complete software bill of materials and do not determine the licensing of other code, data, or assets in the project; no project-wide license is separately declared in the repository.
+
+This project is for visualization and educational exploration only. Do not use it for navigation, engineering, emergency response, surveying, or any other purpose requiring precise geographic data. Terrain, place names, elevations, and water-network information may be inaccurate, incomplete, or unverified. The project is provided “as is,” without express or implied warranties.
