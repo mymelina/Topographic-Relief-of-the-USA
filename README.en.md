@@ -5,7 +5,7 @@
 A Chinese-language 3D terrain visualization of the United States, delivered as a single HTML file. The interface displays U.S. terrain, state selection, and several landform details.
 
 [![Download v1.0.0](https://img.shields.io/badge/下载-v1.0.0-2563eb)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest)
-[![Single-file HTML](https://img.shields.io/badge/Delivery-Single%20HTML%20file-0f766e)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest/download/index.html)
+[![Single-file HTML](https://img.shields.io/badge/交付-单文件%20HTML-0f766e)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest/download/index.html)
 
 > **Current release method:** Download `usa-topographic-v3.html` from the Release and open it in a browser.
 ## Demo video
