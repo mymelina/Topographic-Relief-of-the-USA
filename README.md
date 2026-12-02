@@ -1,5 +1,7 @@
 # 美国三维地势图 · 3D Topographic Relief of the USA
 
+[English](README.en.md)
+
 一个中文界面的美国三维地形可视化项目，以单个 HTML 文件交付。界面展示美国地形、州选择和若干地貌信息。
 
 [![下载 v1.0.0](https://img.shields.io/badge/下载-v1.0.0-2563eb)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest)
