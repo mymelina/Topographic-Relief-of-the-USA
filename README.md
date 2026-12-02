@@ -6,6 +6,11 @@
 [![单文件 HTML](https://img.shields.io/badge/交付-单文件%20HTML-0f766e)](https://github.com/Denxer6/Topographic-Relief-of-the-USA/releases/latest/download/index.html)
 
 > **当前发布方式：**下载 Release 中的 `index.html` 后在浏览器打开。本仓库没有启用 GitHub Pages，也不宣称提供在线演示。
+## 演示视频
+
+[下载美国三维地形图演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
+
+> 视频为项目演示录屏；发布时保留原始文件字节，不代表运行兼容性或地形数据已独立验证。
 
 ## 版本下载
 
