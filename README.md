@@ -4,17 +4,41 @@
 
 ## 中文
 
-美国地形交互式可视化项目，各版本以独立 HTML 文件交付。界面展示美国地形、州选择、三维视角控件及若干地貌信息。提供的 8 个版本按既有分类分为 X、R、V 三个系列；系列是版本归类，不代表已验证的性能或精度差异。
+美国地形交互式可视化项目，以独立 HTML 文件交付。界面展示美国地形、州选择、三维视角控件及若干地貌信息；8 个版本分为 X、R、V 三个系列。系列仅用于版本归类，不代表已验证的性能或精度差异。
 
-[![v1.0.0 Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)
+**快速入口：** [观看演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4) · [获取全部 8 个 HTML 版本（v1.0.0 Release）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) · [下载主版本 HTML（原 V4/R4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v3.html)
+
+### 目录
+
+[演示视频](#演示视频) · [系列与版本](#系列与版本) · [Release 下载与校验](#release-下载与校验) · [下载与运行](#下载与运行) · [项目结构、数据与网络](#项目结构数据与网络) · [许可与免责声明](#许可使用限制与免责声明)
 
 ### 演示视频
 
-[观看/下载美国三维地形图演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
+[观看/下载美国三维地形图演示视频（MP4）](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)。这是项目演示录屏，不代表性能或地理精度测试结果。
 
-视频为项目演示录屏，不代表性能或地理精度测试结果。
+### 下载与运行
+
+1. 从 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) 选择并下载所需 HTML 版本；下方版本表也提供逐个下载链接。
+2. 在启用 WebGL 的现代桌面浏览器中打开下载文件。若浏览器限制本地文件功能或页面无法正常显示，可在文件所在目录启动临时静态服务器：
+
+   ```sh
+   python -m http.server 8000
+   ```
+
+   然后访问 `http://localhost:8000/<下载的文件名>`。该命令只提供静态文件服务，不会安装项目依赖。
+3. 如需验证文件完整性，计算 SHA-256 并与版本表中的值比较。
+
+运行环境要求基于静态检查，未经兼容性实测；不同浏览器、操作系统、显卡和移动设备上的兼容性，以及实际帧率、内存/显存占用、渲染和导出结果均未验证。
+
+**注意事项：** 页面中提及的地形数据来源与数量未独立核实；R1、R2 和原 V4/R4 在线打开时可能请求 Cloudflare Web Analytics 外部脚本；仓库未另行声明项目级许可。本项目不适用于依赖精确地理数据的用途。详见[数据与网络限制](#项目结构数据与网络)和[许可说明](#许可使用限制与免责声明)。
 
 ### 系列与版本
+
+| 系列 | 版本（数量） |
+| --- | --- |
+| X | X-160FPS（1） |
+| R | R0-nightlight、R1、R2、原 V4/R4（4） |
+| V | V0、V1、V2（3） |
 
 **X 系列：X-160FPS（1 个版本）**
 
@@ -67,20 +91,6 @@ Get-FileHash .\usa-topographic-v3.html -Algorithm SHA256
 shasum -a 256 usa-topographic-v3.html
 ```
 
-### 下载与运行
-
-1. 从上表或 [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) 下载所需 HTML 文件。
-2. 在启用 WebGL 的现代桌面浏览器中打开下载文件。若浏览器限制本地文件功能或页面无法正常显示，可在文件所在目录启动临时静态服务器：
-
-   ```sh
-   python -m http.server 8000
-   ```
-
-   然后访问 `http://localhost:8000/<下载的文件名>`。该命令只提供静态文件服务，不会安装项目依赖。
-3. 如需验证文件完整性，计算 SHA-256 并与版本表中的值比较。
-
-运行环境要求基于静态检查，未经兼容性实测。浏览器需支持 WebGL；建议使用桌面设备。不同浏览器、操作系统、显卡和移动设备上的兼容性，以及实际帧率、内存/显存占用、渲染和导出结果均未验证。
-
 ### 项目结构、数据与网络
 
 仓库根目录的 [`index.html`](index.html) 是主版本文件，大小为 `31,575,429` 字节，SHA-256 为 `C43BEEA0ADD26867B957C344E21AD3E1BA6E8EC1A7FDCEA8228352AB5621C9B1`。静态检查显示页面将界面代码、样式和大量内容放在单个 HTML 中；识别到 React 19.2.6 与 Three.js r187。
@@ -99,17 +109,41 @@ shasum -a 256 usa-topographic-v3.html
 
 ## English
 
-An interactive visualization of U.S. terrain, delivered as individual HTML files. The interface presents U.S. terrain, state selection, 3D view controls, and some landform information. The eight supplied versions are grouped into three established series: X, R, and V. These are version groupings, not verified claims about differences in performance or accuracy.
+An interactive visualization of U.S. terrain, delivered as individual HTML files. The interface presents terrain, state selection, 3D view controls, and some landform information. The eight versions are grouped into three series: X, R, and V. These are version groupings, not verified claims about differences in performance or accuracy.
 
-[![v1.0.0 Release](https://img.shields.io/badge/Release-v1.0.0-2563eb)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0)
+**Quick links:** [Watch the demo video (MP4)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4) · [Get all 8 HTML versions (v1.0.0 Release)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0) · [Download the main HTML version (original V4/R4)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/usa-topographic-v3.html)
+
+### Contents
+
+[Demo video](#demo-video) · [Series and versions](#series-and-versions) · [Release downloads and checksums](#release-downloads-and-checksums) · [Download and run](#download-and-run) · [Data and network](#project-structure-data-and-network) · [Licensing and disclaimer](#licensing-use-limitations-and-disclaimer)
 
 ### Demo video
 
-[Watch or download the U.S. 3D terrain demo video (MP4)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4)
+[Watch or download the U.S. 3D terrain demo video (MP4)](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/download/v1.0.0/topographic-relief-usa-demo.mp4). This is a screen recording for demonstration, not a performance or geographic-accuracy test.
 
-The video is a screen recording for demonstration; it is not a performance or geographic-accuracy test.
+### Download and run
+
+1. Choose and download an HTML version from the [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0); individual download links are also in the version table below.
+2. Open the downloaded file in a modern desktop browser with WebGL enabled. If the browser restricts local-file features or the page does not display correctly, start a temporary static server in the file's directory:
+
+   ```sh
+   python -m http.server 8000
+   ```
+
+   Then visit `http://localhost:8000/<downloaded-filename>`. This command only serves static files; it does not install project dependencies.
+3. To verify the file, calculate its SHA-256 and compare it with the version table.
+
+Runtime requirements are based on static inspection and have not been tested for compatibility. Compatibility across browsers, operating systems, graphics cards, and mobile devices—and actual frame rate, memory/video-memory use, rendering, and export results—has not been verified.
+
+**Notes:** The terrain-data sources and counts mentioned in the page have not been independently verified. R1, R2, and the original V4/R4 may request an external Cloudflare Web Analytics script when opened online. The repository does not separately declare a project-wide license. This project is not suitable for uses requiring precise geographic data; see [data and network limitations](#project-structure-data-and-network) and [licensing](#licensing-use-limitations-and-disclaimer).
 
 ### Series and versions
+
+| Series | Versions (count) |
+| --- | --- |
+| X | X-160FPS (1) |
+| R | R0-nightlight, R1, R2, original V4/R4 (4) |
+| V | V0, V1, V2 (3) |
 
 **X series: X-160FPS (1 version)**
 
@@ -161,20 +195,6 @@ Get-FileHash .\usa-topographic-v3.html -Algorithm SHA256
 ```sh
 shasum -a 256 usa-topographic-v3.html
 ```
-
-### Download and run
-
-1. Download the desired HTML file from the table above or the [v1.0.0 Release](https://github.com/mymelina/Topographic-Relief-of-the-USA/releases/tag/v1.0.0).
-2. Open the downloaded file in a modern desktop browser with WebGL enabled. If the browser restricts local-file features or the page does not display correctly, start a temporary static server in the file's directory:
-
-   ```sh
-   python -m http.server 8000
-   ```
-
-   Then visit `http://localhost:8000/<downloaded-filename>`. This command only serves static files; it does not install project dependencies.
-3. To verify the file, calculate its SHA-256 and compare it with the version table.
-
-Runtime requirements are based on static inspection and have not been tested for compatibility. The browser must support WebGL; a desktop device is recommended. Compatibility across browsers, operating systems, graphics cards, and mobile devices—and actual frame rate, memory/video-memory use, rendering, and export results—has not been verified.
 
 ### Project structure, data, and network
 
